@@ -164,10 +164,10 @@ O framework também oferece gerenciamento de memória de execução, hierarquias
 ```
 ROADMAP DE IMPLEMENTAÇÃO
 Progresso do projeto
-0/20
+1/20
 
 Fase 1 — Fundação
-[ ] Criar o repositório Local Agent
+[X] Criar o repositório Local Agent
 [ ] Configurar ambiente Python e smolagents
 [ ] Baixar e carregar um modelo local
 [ ] Executar a primeira tarefa
